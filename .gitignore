@@ -9,3 +9,4 @@ docs/
 test.py
 testTelegramBot.py
 *.pt
+known_faces/
